@@ -1,23 +1,34 @@
-import { Stack } from "expo-router";
-import { StackScreen } from "react-native-screens";
-import {Text} from "react-native"
+import FontAwesome from '@expo/vector-icons/FontAwesome';
+import { Tabs } from 'expo-router';
 
-export default function RootLayout() {
+export default function TabLayout() {
   return (
-    <>
-    
-     <Stack>
-      <Stack.Screen 
-      name="index"
-      options={{
-        title:"home"
-      }}
+    <Tabs screenOptions={{ tabBarActiveTintColor: 'black' }}>
+
+      <Tabs.Screen
+        name="index"
+        options={{
+          title: 'Home',
+          tabBarIcon: ({ color }) => <FontAwesome size={28} name="home" color={color} />,
+        }}
       />
-    </Stack>
+      <Tabs.Screen
+        name="setting"
+        options={{
+          title: 'Settings',
+          tabBarIcon: ({ color }) => <FontAwesome size={28} name="cog" color={color} />,
+        }}
+      />
 
-    
-    </>
-   
-  )
+       <Tabs.Screen
+        name="icons"
+        options={{
+          title: 'Icons',
+          tabBarIcon: ({ color }) => <FontAwesome name="fonticons" size={24} color="black" />
+        }}
+      />
 
+
+    </Tabs>
+  );
 }

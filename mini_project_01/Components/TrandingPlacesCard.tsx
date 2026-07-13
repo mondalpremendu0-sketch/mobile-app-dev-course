@@ -40,10 +40,12 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
   imContainer:{
-    margin: 10,
-    width: 340,
+    alignSelf:'center',
+    width: 330,
     backgroundColor:'white',
-    borderRadius: 10
+    borderRadius: 10,
+    marginTop: 18,
+    marginBottom: 10
   },
 
   imgContainer:{
@@ -51,7 +53,7 @@ const styles = StyleSheet.create({
   },
   image:{
     height:250,
-    width: 340,
+    width: 330,
     borderTopLeftRadius: 10,
     borderTopRightRadius: 10
   },
